@@ -39,7 +39,7 @@ redirect_from:
 <section class="homepage-section" id="news">
   <div class="section-heading"><span>Updates</span><h2>News</h2></div>
   <div class="news-panel">
-    <div class="news-item news-item--featured"><time>2026.08</time><p>One paper was accepted by <strong>AAAI 2027</strong>.</p></div>
+    <div class="news-item news-item--featured"><time>2026.12</time><p>One paper was accepted by <strong>AAAI 2027</strong>.</p></div>
     <div class="news-item"><time>2026.08</time><p>Successfully defended my Ph.D. thesis at The University of Sydney.</p></div>
     <div class="news-item"><time>2026.06</time><p>One paper was accepted by <strong>ECCV 2026</strong>.</p></div>
     <div class="news-item"><time>2026.05</time><p>Selected as a <strong>DAAD AINeT Fellow</strong> in the AI in Neuroscience track.</p></div>
